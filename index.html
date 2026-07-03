@@ -1,0 +1,2214 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>採用・定着ブランディング 90日伴走パッケージ | AIシズルラボ</title>
+<meta name="description" content="求人を出しても応募が来ないを終わりにする。動画・LP・SNS・チラシを一貫整備し、価値観の合う仲間が集まる会社へ。90日間伴走する採用ブランディングパッケージ ¥300,000+税">
+<meta property="og:title" content="採用・定着ブランディング 90日伴走パッケージ | AIシズルラボ">
+<meta property="og:description" content="経営者の想いを採用力に変え、価値観の合う仲間が集まる会社へ。90日間伴走する採用ブランディングパッケージ。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏢</text></svg>">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;900&family=Noto+Serif+JP:wght@400;500;600;700&display=swap');
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --navy: #1A2744;
+    --dark-navy: #0F1A2E;
+    --teal: #2B7A8C;
+    --light-teal: #3AAFB9;
+    --accent: #4ECDC4;
+    --warm: #F7A072;
+    --soft-bg: #F5F7FA;
+    --body-text: #334155;
+    --white: #FFFFFF;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    color: var(--body-text);
+    overflow-x: hidden;
+    background: var(--white);
+  }
+
+  /* ============================================
+     HERO SECTION
+     ============================================ */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #0F1A2E 0%, #1A2744 40%, #1E3354 70%, #223A5E 100%);
+    overflow: hidden;
+  }
+
+  /* Animated mesh background */
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 900px;
+    height: 900px;
+    background: radial-gradient(circle, rgba(78, 205, 196, 0.12) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float1 20s ease-in-out infinite;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -10%;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(58, 175, 185, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float2 25s ease-in-out infinite;
+  }
+
+  @keyframes float1 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(-40px, 60px) scale(1.05); }
+    66% { transform: translate(30px, -30px) scale(0.95); }
+  }
+
+  @keyframes float2 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(50px, -40px) scale(1.08); }
+  }
+
+  /* Floating particles */
+  .particles {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: rgba(78, 205, 196, 0.3);
+    border-radius: 50%;
+    animation: particleFloat linear infinite;
+  }
+
+  .particle:nth-child(1) { left: 10%; top: 20%; animation-duration: 15s; animation-delay: 0s; }
+  .particle:nth-child(2) { left: 25%; top: 60%; animation-duration: 20s; animation-delay: 2s; width: 3px; height: 3px; }
+  .particle:nth-child(3) { left: 55%; top: 15%; animation-duration: 18s; animation-delay: 4s; width: 5px; height: 5px; }
+  .particle:nth-child(4) { left: 70%; top: 45%; animation-duration: 22s; animation-delay: 1s; }
+  .particle:nth-child(5) { left: 85%; top: 75%; animation-duration: 16s; animation-delay: 3s; width: 3px; height: 3px; }
+  .particle:nth-child(6) { left: 40%; top: 80%; animation-duration: 19s; animation-delay: 5s; width: 6px; height: 6px; opacity: 0.2; }
+  .particle:nth-child(7) { left: 60%; top: 30%; animation-duration: 21s; animation-delay: 7s; }
+  .particle:nth-child(8) { left: 15%; top: 45%; animation-duration: 17s; animation-delay: 6s; width: 5px; height: 5px; }
+
+  @keyframes particleFloat {
+    0% { transform: translateY(0) translateX(0); opacity: 0; }
+    10% { opacity: 0.6; }
+    90% { opacity: 0.6; }
+    100% { transform: translateY(-120px) translateX(40px); opacity: 0; }
+  }
+
+  /* Grid pattern overlay */
+  .grid-overlay {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(78, 205, 196, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(78, 205, 196, 0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    z-index: 0;
+  }
+
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 40px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  /* Left: Copy */
+  .hero-copy {
+    animation: fadeInUp 1s ease-out;
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 18px;
+    background: rgba(78, 205, 196, 0.12);
+    border: 1px solid rgba(78, 205, 196, 0.25);
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--accent);
+    margin-bottom: 28px;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-badge::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.3); }
+  }
+
+  .hero-lead {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.55);
+    letter-spacing: 0.15em;
+    margin-bottom: 20px;
+  }
+
+  .hero-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(28px, 3.5vw, 44px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.5;
+    margin-bottom: 12px;
+  }
+
+  .hero-title .highlight {
+    position: relative;
+    color: var(--accent);
+    display: inline;
+  }
+
+  .hero-title .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: rgba(78, 205, 196, 0.15);
+    border-radius: 4px;
+    z-index: -1;
+  }
+
+  .hero-subtitle {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(20px, 2.5vw, 30px);
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.6;
+    margin-bottom: 32px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 40px;
+    max-width: 520px;
+  }
+
+  /* CTA buttons */
+  .hero-cta {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 48px;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 40px;
+    background: linear-gradient(135deg, var(--accent) 0%, var(--teal) 100%);
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 24px rgba(78, 205, 196, 0.3);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-primary::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, transparent 100%);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(78, 205, 196, 0.4);
+  }
+
+  .btn-primary:hover::before { opacity: 1; }
+
+  .btn-primary .arrow {
+    transition: transform 0.3s;
+  }
+
+  .btn-primary:hover .arrow {
+    transform: translateX(4px);
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 18px 32px;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .btn-secondary:hover {
+    border-color: rgba(255, 255, 255, 0.35);
+    color: var(--white);
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  /* Trust signals */
+  .trust-row {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.45);
+  }
+
+  .trust-icon {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+
+  /* Right: Visual card stack */
+  .hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeInUp 1s ease-out 0.3s both;
+  }
+
+  .visual-container {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+  }
+
+  /* Main card */
+  .main-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 40px 36px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .card-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--accent), var(--teal));
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .card-header-text h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 3px;
+  }
+
+  .card-header-text p {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.45);
+  }
+
+  .deliverables {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .deliverable {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: all 0.3s;
+  }
+
+  .deliverable:hover {
+    background: rgba(78, 205, 196, 0.08);
+    border-color: rgba(78, 205, 196, 0.15);
+  }
+
+  .deliverable-icon {
+    width: 32px;
+    height: 32px;
+    background: rgba(78, 205, 196, 0.12);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 15px;
+  }
+
+  .deliverable-text {
+    font-size: 12px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.4;
+  }
+
+  .card-price {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 20px 24px;
+    background: linear-gradient(135deg, rgba(78, 205, 196, 0.1) 0%, rgba(43, 122, 140, 0.08) 100%);
+    border-radius: 14px;
+    border: 1px solid rgba(78, 205, 196, 0.15);
+  }
+
+  .price-label {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 500;
+  }
+
+  .price-value {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: -0.02em;
+  }
+
+  .price-value .yen {
+    font-size: 18px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.6);
+    margin-right: 2px;
+  }
+
+  .price-value .tax {
+    font-size: 13px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.4);
+    margin-left: 4px;
+  }
+
+  /* Floating mini cards */
+  .float-card {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 16px 20px;
+    z-index: 3;
+    animation: floatCard 6s ease-in-out infinite;
+  }
+
+  .float-card-1 {
+    top: -20px;
+    right: -30px;
+    animation-delay: 0s;
+  }
+
+  .float-card-2 {
+    bottom: -30px;
+    left: -40px;
+    animation-delay: 2s;
+  }
+
+  @keyframes floatCard {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .float-card .fc-number {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .float-card .fc-label {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.5);
+    white-space: nowrap;
+  }
+
+  /* Scroll indicator */
+  .scroll-indicator {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 2;
+    animation: fadeInUp 1s ease-out 1s both;
+  }
+
+  .scroll-text {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.3);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  .scroll-line {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, rgba(78, 205, 196, 0.5), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+
+  @keyframes scrollPulse {
+    0%, 100% { transform: scaleY(1); opacity: 1; }
+    50% { transform: scaleY(0.6); opacity: 0.4; }
+  }
+
+  /* ============================================
+     PAIN POINTS STRIP (below hero)
+     ============================================ */
+  .pain-strip {
+    background: var(--white);
+    padding: 80px 40px;
+    position: relative;
+  }
+
+  .pain-strip-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .pain-strip .section-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--teal);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .pain-strip h2 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 48px;
+    line-height: 1.5;
+  }
+
+  .pain-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: left;
+  }
+
+  .pain-item {
+    display: flex;
+    gap: 16px;
+    padding: 24px;
+    background: var(--soft-bg);
+    border-radius: 16px;
+    transition: all 0.3s;
+    border: 1px solid transparent;
+  }
+
+  .pain-item:hover {
+    border-color: rgba(43, 122, 140, 0.15);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  }
+
+  .pain-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--white);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+
+  .pain-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--navy);
+    line-height: 1.5;
+  }
+
+  .pain-text span {
+    display: block;
+    font-weight: 400;
+    font-size: 12px;
+    color: #64748B;
+    margin-top: 4px;
+    line-height: 1.6;
+  }
+
+  /* ============================================
+     RESPONSIVE
+     ============================================ */
+  @media (max-width: 900px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      padding: 100px 24px 60px;
+      gap: 40px;
+    }
+
+    .hero-visual {
+      order: 1;
+    }
+
+    .visual-container {
+      max-width: 400px;
+    }
+
+    .float-card-1 { right: -10px; top: -10px; }
+    .float-card-2 { left: -10px; bottom: 20px; }
+
+    .hero-cta {
+      justify-content: center;
+    }
+
+    .hero-copy {
+      text-align: center;
+    }
+
+    .hero-description {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .trust-row {
+      justify-content: center;
+    }
+
+    .deliverables {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .float-card {
+      display: none;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hero-inner {
+      padding: 80px 16px 40px;
+    }
+
+    .main-card {
+      padding: 28px 20px;
+    }
+
+    .hero-cta {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .btn-primary, .btn-secondary {
+      justify-content: center;
+    }
+
+    .pain-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (min-width: 481px) and (max-width: 900px) {
+    .pain-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  /* ============================================
+     SHARED SECTION STYLES
+     ============================================ */
+  .section {
+    padding: 100px 40px;
+  }
+
+  .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--teal);
+    letter-spacing: 0.2em;
+    margin-bottom: 16px;
+  }
+
+  .section-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+
+  .section-lead {
+    font-size: 15px;
+    color: #64748B;
+    line-height: 1.8;
+    margin-bottom: 48px;
+    max-width: 640px;
+  }
+
+  .section--dark {
+    background: linear-gradient(135deg, #0F1A2E 0%, #1A2744 100%);
+  }
+
+  .section--dark .section-title { color: var(--white); }
+  .section--dark .section-lead { color: rgba(255,255,255,0.55); }
+  .section--dark .section-tag { color: var(--accent); }
+
+  .section--gray {
+    background: var(--soft-bg);
+  }
+
+  /* ============================================
+     REASON SECTION
+     ============================================ */
+  .reason-visual {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 0;
+    align-items: stretch;
+    margin-bottom: 40px;
+  }
+
+  .reason-box {
+    padding: 36px 32px;
+    border-radius: 20px;
+  }
+
+  .reason-box--company {
+    background: var(--soft-bg);
+  }
+
+  .reason-box--seeker {
+    background: #FEF2F2;
+  }
+
+  .reason-box h4 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid rgba(0,0,0,0.06);
+  }
+
+  .reason-box--company h4 { color: var(--navy); }
+  .reason-box--seeker h4 { color: #9B1C1C; }
+
+  .reason-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .reason-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--body-text);
+    line-height: 1.5;
+  }
+
+  .reason-list li::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .reason-box--company .reason-list li::before { background: var(--teal); }
+  .reason-box--seeker .reason-list li::before { background: #DC2626; }
+
+  .reason-gap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 24px;
+  }
+
+  .gap-symbol {
+    width: 64px;
+    height: 64px;
+    background: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+
+  .gap-symbol svg { color: var(--teal); }
+
+  .reason-conclusion {
+    text-align: center;
+    padding: 28px 32px;
+    background: var(--navy);
+    border-radius: 16px;
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 768px) {
+    .reason-visual {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .reason-gap {
+      padding: 8px 0;
+      transform: rotate(90deg);
+    }
+  }
+
+  /* ============================================
+     SERVICE / APPROACH SECTION
+     ============================================ */
+  .approach-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .approach-card {
+    padding: 32px 28px;
+    background: var(--white);
+    border-radius: 20px;
+    border: 1px solid #E2E8F0;
+    transition: all 0.3s;
+    text-align: center;
+  }
+
+  .approach-card:hover {
+    border-color: rgba(43, 122, 140, 0.2);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.06);
+  }
+
+  .approach-icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 20px;
+    background: linear-gradient(135deg, rgba(78, 205, 196, 0.12), rgba(43, 122, 140, 0.08));
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+  }
+
+  .approach-card h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+
+  .approach-card p {
+    font-size: 13px;
+    color: #64748B;
+    line-height: 1.7;
+  }
+
+  .approach-message {
+    text-align: center;
+    font-size: 15px;
+    color: var(--body-text);
+    line-height: 1.8;
+    padding: 24px;
+    background: var(--soft-bg);
+    border-radius: 12px;
+  }
+
+  .approach-message strong {
+    color: var(--teal);
+  }
+
+  @media (max-width: 768px) {
+    .approach-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ============================================
+     TIMELINE SECTION
+     ============================================ */
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    position: relative;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    top: 40px;
+    left: 10%;
+    right: 10%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--teal), var(--navy));
+    border-radius: 2px;
+    z-index: 0;
+  }
+
+  .timeline-phase {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+  }
+
+  .phase-dot {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: var(--white);
+    font-weight: 700;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  }
+
+  .phase-dot .phase-days {
+    font-size: 18px;
+    line-height: 1;
+  }
+
+  .phase-dot .phase-unit {
+    font-size: 10px;
+    font-weight: 500;
+    opacity: 0.8;
+  }
+
+  .phase-1 .phase-dot { background: linear-gradient(135deg, var(--accent), var(--light-teal)); }
+  .phase-2 .phase-dot { background: linear-gradient(135deg, var(--light-teal), var(--teal)); }
+  .phase-3 .phase-dot { background: linear-gradient(135deg, var(--teal), var(--navy)); }
+
+  .phase-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 16px;
+  }
+
+  .phase-items {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px 20px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.08);
+    margin: 0 8px;
+  }
+
+  .phase-items li {
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .phase-items li::before {
+    content: '✓';
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 768px) {
+    .timeline {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+    .timeline::before {
+      display: none;
+    }
+    .phase-items {
+      margin: 0;
+    }
+  }
+
+  /* ============================================
+     BEFORE / AFTER SECTION
+     ============================================ */
+  .ba-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .ba-column h3 {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .ba-column--before h3 {
+    background: #FEE2E2;
+    color: #991B1B;
+  }
+
+  .ba-column--after h3 {
+    background: #D1FAE5;
+    color: #065F46;
+  }
+
+  .ba-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .ba-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .ba-column--before .ba-list li {
+    background: #FFF5F5;
+    color: #991B1B;
+  }
+
+  .ba-column--after .ba-list li {
+    background: #F0FDF4;
+    color: #065F46;
+  }
+
+  .ba-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .ba-column--before .ba-icon {
+    background: #FECACA;
+    color: #991B1B;
+  }
+
+  .ba-column--after .ba-icon {
+    background: #A7F3D0;
+    color: #065F46;
+  }
+
+  @media (max-width: 768px) {
+    .ba-grid {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  }
+
+  /* ============================================
+     PRICING SECTION
+     ============================================ */
+  .pricing-card {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.08);
+    border: 1px solid #E2E8F0;
+  }
+
+  .pricing-header {
+    background: linear-gradient(135deg, var(--navy) 0%, #223A5E 100%);
+    padding: 40px 48px;
+    text-align: center;
+  }
+
+  .pricing-header h3 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 12px;
+  }
+
+  .pricing-amount {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 52px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: -0.02em;
+  }
+
+  .pricing-amount .yen { font-size: 28px; color: rgba(255,255,255,0.6); margin-right: 4px; }
+  .pricing-amount .tax { font-size: 16px; font-weight: 400; color: rgba(255,255,255,0.4); margin-left: 6px; }
+
+  .pricing-period {
+    font-size: 14px;
+    color: var(--accent);
+    margin-top: 8px;
+    font-weight: 500;
+  }
+
+  .pricing-body {
+    padding: 40px 48px;
+  }
+
+  .pricing-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    list-style: none;
+    margin-bottom: 32px;
+  }
+
+  .pricing-items li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--body-text);
+    padding: 10px 0;
+  }
+
+  .pricing-items li .check {
+    width: 22px;
+    height: 22px;
+    background: linear-gradient(135deg, var(--accent), var(--teal));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .pricing-note {
+    font-size: 12px;
+    color: #94A3B8;
+    line-height: 1.7;
+    padding-top: 20px;
+    border-top: 1px solid #E2E8F0;
+  }
+
+  @media (max-width: 600px) {
+    .pricing-header, .pricing-body { padding: 32px 24px; }
+    .pricing-items { grid-template-columns: 1fr; }
+    .pricing-amount { font-size: 40px; }
+  }
+
+  /* ============================================
+     CTA SECTION
+     ============================================ */
+  .cta-section {
+    padding: 100px 40px;
+    background: linear-gradient(135deg, #0F1A2E 0%, #1A2744 60%, #1E3354 100%);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(78, 205, 196, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  .cta-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .cta-inner .section-tag {
+    color: var(--accent);
+  }
+
+  .cta-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(24px, 3.5vw, 36px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .cta-lead {
+    font-size: 15px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.9;
+    margin-bottom: 40px;
+  }
+
+  .cta-steps {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 48px;
+    flex-wrap: wrap;
+  }
+
+  .cta-step {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 100px;
+    border: 1px solid rgba(255,255,255,0.08);
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    font-weight: 500;
+  }
+
+  .cta-step .step-num {
+    width: 22px;
+    height: 22px;
+    background: var(--teal);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: var(--white);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .cta-arrow {
+    color: rgba(255,255,255,0.2);
+    font-size: 14px;
+  }
+
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 22px 56px;
+    background: linear-gradient(135deg, var(--accent) 0%, var(--teal) 100%);
+    color: var(--white);
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 14px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 24px rgba(78, 205, 196, 0.3);
+    margin-bottom: 24px;
+  }
+
+  .cta-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 40px rgba(78, 205, 196, 0.45);
+  }
+
+  .cta-sub {
+    font-size: 13px;
+    color: rgba(255,255,255,0.35);
+  }
+
+  /* ============================================
+     CONTACT FORM
+     ============================================ */
+  .form-container {
+    max-width: 640px;
+    margin: 0 auto;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 24px;
+    padding: 48px 44px;
+    text-align: left;
+  }
+
+  /* CTA Benefits & Modal Button */
+  .cta-benefits {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+  }
+
+  .cta-benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    color: rgba(255,255,255,0.75);
+  }
+
+  .cta-benefit-icon {
+    width: 22px;
+    height: 22px;
+    background: linear-gradient(135deg, var(--accent), var(--teal));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--white);
+    flex-shrink: 0;
+  }
+
+  .cta-modal-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 22px 64px;
+    font-size: 19px;
+    font-weight: 700;
+    font-family: 'Noto Sans JP', sans-serif;
+    color: var(--white);
+    background: linear-gradient(135deg, var(--accent) 0%, var(--teal) 100%);
+    border: none;
+    border-radius: 60px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 32px rgba(78, 205, 196, 0.35);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-modal-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+    transition: left 0.5s;
+  }
+
+  .cta-modal-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 40px rgba(78, 205, 196, 0.5);
+  }
+
+  .cta-modal-btn:hover::before {
+    left: 100%;
+  }
+
+  .cta-modal-btn-arrow {
+    font-size: 22px;
+    transition: transform 0.3s;
+  }
+
+  .cta-modal-btn:hover .cta-modal-btn-arrow {
+    transform: translateX(4px);
+  }
+
+  .cta-note {
+    margin-top: 16px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.35);
+  }
+
+  /* Form Modal Overlay */
+  .form-modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+    overflow-y: auto;
+  }
+
+  .form-modal-overlay.active {
+    display: flex;
+  }
+
+  .form-modal {
+    background: var(--white);
+    border-radius: 20px;
+    width: 100%;
+    max-width: 680px;
+    position: relative;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.4);
+    animation: modalSlideIn 0.35s ease;
+    overflow: hidden;
+  }
+
+  @keyframes modalSlideIn {
+    from { opacity: 0; transform: translateY(30px) scale(0.97); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+
+  .form-modal-close {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: rgba(0,0,0,0.06);
+    border-radius: 50%;
+    font-size: 24px;
+    color: #666;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    z-index: 1;
+  }
+
+  .form-modal-close:hover {
+    background: rgba(0,0,0,0.12);
+    color: #333;
+  }
+
+  .form-modal-header {
+    background: linear-gradient(135deg, var(--navy) 0%, #1e3a5f 100%);
+    padding: 36px 40px 28px;
+    text-align: center;
+  }
+
+  .form-modal-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--accent), var(--teal));
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 16px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+    letter-spacing: 0.5px;
+  }
+
+  .form-modal-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+
+  .form-modal-sub {
+    font-size: 13px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.7;
+  }
+
+  .form-modal-body {
+    padding: 0;
+    background: #fafafa;
+  }
+
+  .form-modal-body iframe {
+    display: block;
+  }
+
+  @media (max-width: 600px) {
+    .cta-benefits {
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .cta-modal-btn {
+      padding: 18px 40px;
+      font-size: 16px;
+    }
+    .form-modal {
+      border-radius: 14px;
+    }
+    .form-modal-header {
+      padding: 28px 24px 20px;
+    }
+    .form-modal-title {
+      font-size: 18px;
+    }
+  }
+
+  /* ============================================
+     FOOTER
+     ============================================ */
+  .site-footer {
+    padding: 40px;
+    background: #0A1220;
+    text-align: center;
+  }
+
+  .footer-company {
+    font-size: 14px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 6px;
+  }
+
+  .footer-copy {
+    font-size: 11px;
+    color: rgba(255,255,255,0.25);
+  }
+
+  @media (max-width: 480px) {
+    .section {
+      padding: 64px 20px;
+    }
+    .cta-section {
+      padding: 64px 20px;
+    }
+  }
+
+  /* ============================================
+     FIXED HEADER
+     ============================================ */
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9000;
+    padding: 0 40px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.35s;
+  }
+
+  .site-header.scrolled {
+    background: rgba(15, 26, 46, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+  }
+
+  .header-logo {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.5px;
+    opacity: 0.85;
+  }
+
+  .header-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 24px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Noto Sans JP', sans-serif;
+    color: var(--white);
+    background: linear-gradient(135deg, var(--accent), var(--teal));
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s;
+    opacity: 0;
+    transform: translateY(-8px);
+    pointer-events: none;
+  }
+
+  .site-header.scrolled .header-cta {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .header-cta:hover {
+    box-shadow: 0 4px 20px rgba(78, 205, 196, 0.4);
+    transform: translateY(-1px);
+  }
+
+  @media (max-width: 600px) {
+    .site-header { padding: 0 16px; }
+    .header-logo { font-size: 12px; }
+    .header-cta { padding: 7px 16px; font-size: 12px; }
+  }
+
+  /* ============================================
+     SCROLL FADE-IN ANIMATION
+     ============================================ */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .fade-in-delay-1 { transition-delay: 0.1s; }
+  .fade-in-delay-2 { transition-delay: 0.2s; }
+  .fade-in-delay-3 { transition-delay: 0.3s; }
+</style>
+</head>
+<body>
+
+<!-- ==================== HEADER ==================== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-logo">AIシズルラボ</div>
+  <button class="header-cta" onclick="document.getElementById('formModal').classList.add('active')">無料相談はこちら →</button>
+</header>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero">
+  <div class="grid-overlay"></div>
+  <div class="particles">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <div class="hero-inner">
+    <!-- Left: Copy -->
+    <div class="hero-copy">
+      <div class="hero-badge">90日間の伴走支援</div>
+
+      <p class="hero-lead">採用・定着ブランディング</p>
+
+      <h1 class="hero-title">
+        求人を出しても<br>
+        <span class="highlight">応募が来ない</span>を、<br>
+        終わりにする。
+      </h1>
+
+      <p class="hero-subtitle">
+        経営者の想いを採用力に変え、<br>
+        価値観の合う仲間が集まる会社へ。
+      </p>
+
+      <p class="hero-description">
+        動画・LP・SNS・チラシを一貫して整備し、求職者が「ここで働きたい」と感じる共感導線をつくる。採用から定着までを90日間伴走する、中小企業のための採用ブランディングパッケージです。
+      </p>
+
+      <div class="hero-cta">
+        <a href="javascript:void(0)" class="btn-primary" onclick="document.getElementById('formModal').classList.add('active')">
+          無料相談を予約する
+          <span class="arrow">→</span>
+        </a>
+        <a href="#details" class="btn-secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          サービス詳細を見る
+        </a>
+      </div>
+
+      <div class="trust-row">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          動画修正 無制限
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          月2回の戦略ミーティング
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          チャット相談対応
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Visual -->
+    <div class="hero-visual">
+      <div class="visual-container">
+        <!-- Floating card: 90 days -->
+        <div class="float-card float-card-1">
+          <div class="fc-number">90<span style="font-size:16px;color:rgba(255,255,255,0.5);">日間</span></div>
+          <div class="fc-label">伴走サポート</div>
+        </div>
+
+        <!-- Floating card: deliverables count -->
+        <div class="float-card float-card-2">
+          <div class="fc-number">6<span style="font-size:16px;color:rgba(255,255,255,0.5);">点</span></div>
+          <div class="fc-label">制作物をまるごと納品</div>
+        </div>
+
+        <!-- Main card -->
+        <div class="main-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="card-header-text">
+              <h3>90日伴走パッケージ</h3>
+              <p>採用・定着のすべてをカバー</p>
+            </div>
+          </div>
+
+          <div class="deliverables">
+            <div class="deliverable">
+              <div class="deliverable-icon">🎬</div>
+              <div class="deliverable-text">経営者メッセージ<br>動画 1本</div>
+            </div>
+            <div class="deliverable">
+              <div class="deliverable-icon">🎥</div>
+              <div class="deliverable-text">仕事・社員紹介<br>動画 1本</div>
+            </div>
+            <div class="deliverable">
+              <div class="deliverable-icon">🌐</div>
+              <div class="deliverable-text">採用LP<br>1ページ</div>
+            </div>
+            <div class="deliverable">
+              <div class="deliverable-icon">📄</div>
+              <div class="deliverable-text">採用チラシ<br>A4両面 1種</div>
+            </div>
+            <div class="deliverable">
+              <div class="deliverable-icon">📱</div>
+              <div class="deliverable-text">SNS運用設計<br>投稿テーマ提案</div>
+            </div>
+            <div class="deliverable">
+              <div class="deliverable-icon">💬</div>
+              <div class="deliverable-text">戦略ミーティング<br>月2回</div>
+            </div>
+          </div>
+
+          <div class="card-price">
+            <div class="price-label">パッケージ料金</div>
+            <div class="price-value">
+              <span class="yen">¥</span>300,000<span class="tax">+税</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span class="scroll-text">Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ==================== PAIN POINTS ==================== -->
+<section class="pain-strip">
+  <div class="pain-strip-inner">
+    <span class="section-tag fade-in">こんなお悩みありませんか？</span>
+    <h2 class="fade-in">採用に悩む時間を、<br>仲間が集まる会社づくりの時間へ。</h2>
+
+    <div class="pain-grid">
+      <div class="pain-item">
+        <div class="pain-icon">📭</div>
+        <div class="pain-text">
+          求人を出しても応募が来ない
+          <span>媒体を変えても反応が変わらない</span>
+        </div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-icon">🔄</div>
+        <div class="pain-text">
+          採用しても早期離職が続く
+          <span>入社後のミスマッチが解消されない</span>
+        </div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-icon">💸</div>
+        <div class="pain-text">
+          広告費ばかりが増えていく
+          <span>費用対効果が見えない採用コスト</span>
+        </div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-icon">🤔</div>
+        <div class="pain-text">
+          会社の魅力を言葉にできない
+          <span>何を発信すれば良いか分からない</span>
+        </div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-icon">😓</div>
+        <div class="pain-text">
+          人事が兼務で手が回らない
+          <span>採用改善に時間を割けない</span>
+        </div>
+      </div>
+      <div class="pain-item">
+        <div class="pain-icon">🏢</div>
+        <div class="pain-text">
+          大手に条件で勝てない
+          <span>給与・知名度以外の武器がほしい</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== REASON (原因) ==================== -->
+<section class="section" id="details">
+  <div class="section-inner">
+    <span class="section-tag fade-in">採用できない本当の理由</span>
+    <h2 class="section-title fade-in">原因は「期待値のズレ」です。</h2>
+    <p class="section-lead">企業が伝えていることと、求職者が知りたいことの間にギャップがある限り、応募辞退や早期離職はなくなりません。</p>
+
+    <div class="reason-visual">
+      <div class="reason-box reason-box--company">
+        <h4>企業側が思っていること</h4>
+        <ul class="reason-list">
+          <li>経営者として想いはある</li>
+          <li>理念もしっかりある</li>
+          <li>良い会社だと思っている</li>
+          <li>求人広告は出している</li>
+        </ul>
+      </div>
+
+      <div class="reason-gap">
+        <div class="gap-symbol">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </div>
+      </div>
+
+      <div class="reason-box reason-box--seeker">
+        <h4>求職者が感じていること</h4>
+        <ul class="reason-list">
+          <li>仕事内容が具体的に見えない</li>
+          <li>職場の雰囲気が分からない</li>
+          <li>成長できるか不安</li>
+          <li>入社後の現実が想像できない</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reason-conclusion">
+      「働く前の期待」と「入社後の現実」のズレが、<br>応募辞退・早期離職の根本原因です。
+    </div>
+  </div>
+</section>
+
+<!-- ==================== APPROACH (サービス) ==================== -->
+<section class="section section--gray">
+  <div class="section-inner">
+    <span class="section-tag fade-in">私たちの解決策</span>
+    <h2 class="section-title fade-in">想いを「伝わる仕組み」に変えます。</h2>
+    <p class="section-lead">動画・LP・SNS・チラシを一貫して整備し、求職者に届く共感導線をつくります。</p>
+
+    <div class="approach-grid">
+      <div class="approach-card">
+        <div class="approach-icon">🎯</div>
+        <h4>採用課題の整理</h4>
+        <p>経営者ヒアリングで課題を特定し、求めるターゲット像と採用メッセージを設計します。</p>
+      </div>
+      <div class="approach-card">
+        <div class="approach-icon">🎬</div>
+        <h4>動画制作 2本</h4>
+        <p>経営者メッセージ動画と仕事・社員紹介動画で、想いと現場のリアルを届けます。</p>
+      </div>
+      <div class="approach-card">
+        <div class="approach-icon">🌐</div>
+        <h4>採用LP 1ページ</h4>
+        <p>理念・仕事内容・成長環境・社員の声・募集要項を1ページに集約。応募導線まで設計します。</p>
+      </div>
+      <div class="approach-card">
+        <div class="approach-icon">📄</div>
+        <h4>採用チラシ A4両面</h4>
+        <p>説明会・学校訪問・店舗設置に使える採用チラシを、LPと連動したデザインで制作します。</p>
+      </div>
+      <div class="approach-card">
+        <div class="approach-icon">📱</div>
+        <h4>SNS運用設計</h4>
+        <p>発信テーマ・投稿企画・プロフィール設計。動画とLPへの導線を含めた運用計画をつくります。</p>
+      </div>
+      <div class="approach-card">
+        <div class="approach-icon">🤝</div>
+        <h4>90日間の伴走サポート</h4>
+        <p>月2回の戦略ミーティング、チャット相談、応募・面接状況の確認と改善提案を行います。</p>
+      </div>
+    </div>
+
+    <div class="approach-message">
+      動画・LP・SNSは目的ではありません。<br>
+      <strong>価値観の合う人材と出会うための「共感導線」</strong>です。
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TIMELINE (90日フロー) ==================== -->
+<section class="section section--dark">
+  <div class="section-inner" style="text-align:center;">
+    <span class="section-tag fade-in">90日間の進め方</span>
+    <h2 class="section-title fade-in">制作して終わりではなく、運用と改善まで伴走します。</h2>
+    <p class="section-lead" style="margin-left:auto;margin-right:auto;">3つのフェーズで、分析・制作・運用改善までを一貫してサポートします。</p>
+
+    <div class="timeline">
+      <div class="timeline-phase phase-1">
+        <div class="phase-dot">
+          <span class="phase-days">1-30</span>
+          <span class="phase-unit">日目</span>
+        </div>
+        <div class="phase-title">現状分析・採用設計</div>
+        <ul class="phase-items">
+          <li>経営者ヒアリング</li>
+          <li>社員ヒアリング</li>
+          <li>採用課題の整理</li>
+          <li>ターゲット設定</li>
+          <li>採用メッセージ設計</li>
+        </ul>
+      </div>
+
+      <div class="timeline-phase phase-2">
+        <div class="phase-dot">
+          <span class="phase-days">31-60</span>
+          <span class="phase-unit">日目</span>
+        </div>
+        <div class="phase-title">制作・導線構築</div>
+        <ul class="phase-items">
+          <li>動画撮影・編集</li>
+          <li>採用LP制作</li>
+          <li>採用チラシ制作</li>
+          <li>SNS発信テーマ設計</li>
+          <li>求人導線の整備</li>
+        </ul>
+      </div>
+
+      <div class="timeline-phase phase-3">
+        <div class="phase-dot">
+          <span class="phase-days">61-90</span>
+          <span class="phase-unit">日目</span>
+        </div>
+        <div class="phase-title">公開・運用・改善</div>
+        <ul class="phase-items">
+          <li>各媒体へ発信開始</li>
+          <li>応募者反応の確認</li>
+          <li>面接・内定辞退理由の分析</li>
+          <li>導線の改善</li>
+          <li>定着施策の提案</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BEFORE / AFTER ==================== -->
+<section class="section">
+  <div class="section-inner" style="text-align:center;">
+    <span class="section-tag fade-in">導入後に目指す状態</span>
+    <h2 class="section-title fade-in">「求人を出して待つ」から、変わります。</h2>
+    <p class="section-lead" style="margin-left:auto;margin-right:auto;">このパッケージで採用活動がどう変化するかをご紹介します。</p>
+
+    <div class="ba-grid">
+      <div class="ba-column ba-column--before">
+        <h3>BEFORE</h3>
+        <ul class="ba-list">
+          <li><span class="ba-icon">×</span>会社の魅力が伝わらない</li>
+          <li><span class="ba-icon">×</span>求人広告に頼り切り</li>
+          <li><span class="ba-icon">×</span>条件だけで比較される</li>
+          <li><span class="ba-icon">×</span>応募者とのミスマッチが多い</li>
+          <li><span class="ba-icon">×</span>社長の想いが社内外に届かない</li>
+          <li><span class="ba-icon">×</span>人事担当者が疲弊している</li>
+        </ul>
+      </div>
+      <div class="ba-column ba-column--after">
+        <h3>AFTER</h3>
+        <ul class="ba-list">
+          <li><span class="ba-icon">✓</span>自社の魅力が言語化されている</li>
+          <li><span class="ba-icon">✓</span>理念・仕事・職場のリアルが伝わる</li>
+          <li><span class="ba-icon">✓</span>価値観の合う応募者が増える</li>
+          <li><span class="ba-icon">✓</span>面接前の理解度が高まる</li>
+          <li><span class="ba-icon">✓</span>入社後のギャップを減らせる</li>
+          <li><span class="ba-icon">✓</span>採用広報の仕組みが社内に残る</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PRICING ==================== -->
+<section class="section section--gray">
+  <div class="section-inner" style="text-align:center;">
+    <span class="section-tag fade-in">料金プラン</span>
+    <h2 class="section-title fade-in">採用・定着ブランディング 90日伴走パッケージ</h2>
+    <p class="section-lead" style="margin-left:auto;margin-right:auto;">採用広告費や早期離職の損失を減らし、採用・定着の土台をつくる投資です。</p>
+
+    <div class="pricing-card">
+      <div class="pricing-header">
+        <h3>90日伴走パッケージ</h3>
+        <div class="pricing-amount">
+          <span class="yen">¥</span>300,000<span class="tax">+税</span>
+        </div>
+        <div class="pricing-period">支援期間：90日間</div>
+      </div>
+      <div class="pricing-body">
+        <ul class="pricing-items">
+          <li><span class="check">✓</span>経営者ヒアリング・採用課題診断</li>
+          <li><span class="check">✓</span>採用ターゲット・人物像設計</li>
+          <li><span class="check">✓</span>経営者メッセージ動画 1本</li>
+          <li><span class="check">✓</span>仕事・社員紹介動画 1本</li>
+          <li><span class="check">✓</span>採用LP 1ページ</li>
+          <li><span class="check">✓</span>採用チラシ A4両面 1種</li>
+          <li><span class="check">✓</span>SNS運用設計・投稿テーマ提案</li>
+          <li><span class="check">✓</span>月2回のオンラインミーティング</li>
+          <li><span class="check">✓</span>チャット相談対応</li>
+          <li><span class="check">✓</span>動画修正回数 無制限</li>
+        </ul>
+        <p class="pricing-note">
+          ※動画修正無制限は、初稿提出後60日以内・当初企画範囲内に限ります。<br>
+          ※新規撮影、大幅な構成変更、新規動画制作は別途お見積もりとなります。<br>
+          ※SNS投稿代行、広告出稿費、撮影出張費は含まれません。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CTA + FORM ==================== -->
+<section class="cta-section" id="contact">
+  <div class="cta-inner">
+    <span class="section-tag">まずはご相談から</span>
+    <h2 class="cta-title">
+      採用に悩む時間を、<br>
+      仲間が集まる会社づくりの時間へ。
+    </h2>
+    <p class="cta-lead">
+      採用・定着の課題整理から始めてみませんか。<br>
+      まずはお話をお聞かせください。無理な営業は一切いたしません。
+    </p>
+
+    <div class="cta-benefits">
+      <div class="cta-benefit-item">
+        <span class="cta-benefit-icon">✓</span>
+        <span>無料・30分のオンライン相談</span>
+      </div>
+      <div class="cta-benefit-item">
+        <span class="cta-benefit-icon">✓</span>
+        <span>無理な営業は一切なし</span>
+      </div>
+      <div class="cta-benefit-item">
+        <span class="cta-benefit-icon">✓</span>
+        <span>2営業日以内にご連絡</span>
+      </div>
+    </div>
+
+    <button class="cta-modal-btn" id="openFormBtn" onclick="document.getElementById('formModal').classList.add('active')">
+      <span class="cta-modal-btn-text">無料相談を申し込む</span>
+      <span class="cta-modal-btn-arrow">→</span>
+    </button>
+
+    <p class="cta-note">※ 相談だけでもお気軽にどうぞ</p>
+
+    <br>
+    <span class="cta-sub">AIシズルラボ株式会社｜代表 有水 景一</span>
+  </div>
+</section>
+
+<!-- フォームモーダル -->
+<div class="form-modal-overlay" id="formModal">
+  <div class="form-modal">
+    <button class="form-modal-close" onclick="document.getElementById('formModal').classList.remove('active')" aria-label="閉じる">&times;</button>
+    <div class="form-modal-header">
+      <span class="form-modal-badge">無料相談</span>
+      <h3 class="form-modal-title">まずはお気軽にご相談ください</h3>
+      <p class="form-modal-sub">以下のフォームに入力して送信してください。<br>2営業日以内にご連絡いたします。</p>
+    </div>
+    <div class="form-modal-body">
+      <iframe
+        src="https://docs.google.com/forms/d/e/1FAIpQLSdsHmowIUD911ikHXc8ix9dipFCYcTmpc_nQfvVU7Ze4fb6Sw/viewform?embedded=true"
+        width="100%"
+        height="1100"
+        frameborder="0"
+        marginheight="0"
+        marginwidth="0"
+        style="border:none;"
+      >読み込んでいます…</iframe>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="site-footer">
+  <div class="footer-company">AIシズルラボ株式会社</div>
+  <div class="footer-copy">&copy; <span id="footerYear">2025</span> AI Sizzle Lab Inc. All rights reserved.</div>
+</footer>
+
+<script>
+// Copyright year
+document.getElementById('footerYear').textContent = new Date().getFullYear();
+
+// Header scroll effect
+var header = document.getElementById('siteHeader');
+window.addEventListener('scroll', function() {
+  header.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// Scroll fade-in with IntersectionObserver
+var fadeEls = document.querySelectorAll('.fade-in');
+if ('IntersectionObserver' in window) {
+  var obs = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  fadeEls.forEach(function(el) { obs.observe(el); });
+} else {
+  fadeEls.forEach(function(el) { el.classList.add('visible'); });
+}
+requestAnimationFrame(function() {
+  fadeEls.forEach(function(el) {
+    var rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight) el.classList.add('visible');
+  });
+});
+
+// Modal: close on overlay click
+document.getElementById('formModal').addEventListener('click', function(e) {
+  if (e.target === this) this.classList.remove('active');
+});
+
+// Modal: close on Escape key
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') document.getElementById('formModal').classList.remove('active');
+});
+</script>
+
+</body>
+</html>
